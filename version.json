@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
-  "versionCode": 4,
-  "apkUrl": "https://github.com/adrianodeoliveiralima2-lab/FinControl-Updates/releases/download/fincontrol-android-v1.0.3/FinControl-1.0.3.apk",
-  "releasePageUrl": "https://github.com/adrianodeoliveiralima2-lab/FinControl-Updates/releases/tag/fincontrol-android-v1.0.3",
+  "version": "1.0.4",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/adrianodeoliveiralima2-lab/FinControl-Updates/releases/download/fincontrol-android-v1.0.4/FinControl-1.0.4.apk",
+  "releasePageUrl": "https://github.com/adrianodeoliveiralima2-lab/FinControl-Updates/releases/tag/fincontrol-android-v1.0.4",
   "requiresGitHubLogin": false,
   "published": true,
   "notes": "Atualizacao Android assinada disponivel para download publico."
